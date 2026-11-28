@@ -1,0 +1,42 @@
+# Виртуальное окружение Python
+venv/
+.venv/
+env/
+
+# Байт-код Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Файлы переменных окружения (ключи, пароли)
+.env
+.env.local
+*.secret
+
+# База данных (особенно для разработки)
+db.sqlite3
+*.sqlite3
+
+# Медиа и статические файлы, которые не надо хранить в Git
+media/
+staticfiles/
+
+# Локальные настройки Django (если есть отдельный файл)
+myshop/local_settings.py
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
+
+# Артефакты сборки/тестов (если появятся)
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.coverage
